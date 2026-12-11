@@ -8,8 +8,8 @@
     "prepare-model": "sh prepare-model.sh"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Ulises de Oliveira Bravo",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "@huggingface/transformers": "^4.3.2"
